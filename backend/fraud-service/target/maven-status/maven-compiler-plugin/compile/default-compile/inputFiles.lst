@@ -1,0 +1,7 @@
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/config/SecurityConfig.java
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/entity/FraudAlert.java
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/controller/FraudController.java
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/service/FraudDetectionService.java
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/config/DataInitializer.java
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/FraudServiceApplication.java
+/workspace/fraud-service/src/main/java/com/bfsi/banking/fraud/repository/FraudAlertRepository.java

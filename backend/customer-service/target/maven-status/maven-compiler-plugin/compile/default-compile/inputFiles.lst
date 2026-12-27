@@ -1,0 +1,15 @@
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/config/SecurityConfig.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/controller/CustomerController.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/entity/KycDocument.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/repository/UserAccountRepository.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/CustomerServiceApplication.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/entity/CustomerProfile.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/repository/CustomerProfileRepository.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/service/CustomerService.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/dto/AuthDtos.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/entity/UserAccount.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/repository/KycDocumentRepository.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/dto/CustomerDtos.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/service/AuthService.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/config/DataInitializer.java
+/workspace/customer-service/src/main/java/com/bfsi/banking/customer/controller/AuthController.java

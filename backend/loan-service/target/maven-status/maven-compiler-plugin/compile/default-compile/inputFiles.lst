@@ -1,0 +1,10 @@
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/repository/LoanApplicationRepository.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/LoanServiceApplication.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/config/SecurityConfig.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/entity/LoanApplication.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/service/LoanService.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/config/DataInitializer.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/repository/LoanRepaymentRepository.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/controller/LoanController.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/entity/LoanRepaymentSchedule.java
+/workspace/loan-service/src/main/java/com/bfsi/banking/loan/dto/LoanDtos.java

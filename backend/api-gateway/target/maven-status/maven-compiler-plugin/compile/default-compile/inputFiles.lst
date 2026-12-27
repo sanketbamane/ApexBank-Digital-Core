@@ -1,0 +1,2 @@
+/workspace/api-gateway/src/main/java/com/bfsi/banking/gateway/ApiGatewayApplication.java
+/workspace/api-gateway/src/main/java/com/bfsi/banking/gateway/filter/JwtGatewayFilter.java

@@ -1,0 +1,15 @@
+com/bfsi/banking/fraud/entity/FraudAlert$AlertStatus.class
+com/bfsi/banking/fraud/service/FraudDetectionService$FraudStatsResponse.class
+com/bfsi/banking/fraud/config/SecurityConfig.class
+com/bfsi/banking/fraud/repository/FraudAlertRepository.class
+com/bfsi/banking/fraud/service/FraudDetectionService$RiskAssessment.class
+com/bfsi/banking/fraud/controller/FraudController.class
+com/bfsi/banking/fraud/entity/FraudAlert$FraudAlertBuilder.class
+com/bfsi/banking/fraud/entity/FraudAlert.class
+com/bfsi/banking/fraud/FraudServiceApplication.class
+com/bfsi/banking/fraud/config/DataInitializer.class
+com/bfsi/banking/fraud/service/FraudDetectionService$RiskAssessment$RiskAssessmentBuilder.class
+com/bfsi/banking/fraud/controller/FraudController$ResolveAlertRequest.class
+com/bfsi/banking/fraud/service/FraudDetectionService$FraudStatsResponse$FraudStatsResponseBuilder.class
+com/bfsi/banking/fraud/entity/FraudAlert$RiskLevel.class
+com/bfsi/banking/fraud/service/FraudDetectionService.class
